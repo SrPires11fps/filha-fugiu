@@ -1,0 +1,8 @@
+{
+  "name": "Remix De Filha Rejeitada a Princesa da Máfia",
+  "description": "Acesse o dorama completo De Filha Rejeitada a Princesa da Máfia por pagamento único de R$ 10,00, sem mensalidades. Assista à prévia vertical e desbloqueie todos os episódios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
